@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fresh food and drinks made with care.">
+  <title> Food & Beverages</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #29251f;
+      background: #fffaf2;
+      line-height: 1.6;
+    }
+    header {
+      background: #fff;
+      padding: 16px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 10px #00000012;
+    }
+    .logo { font-size: 1.4rem; font-weight: bold; color: #d45a27; }
+    nav a {
+      margin-left: 22px;
+      color: #29251f;
+      text-decoration: none;
+    }
+    nav a:hover { color: #d45a27; }
+    .hero {
+      min-height: 440px;
+      padding: 80px 8%;
+      display: flex;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(90deg, #20170dcc, #20170d44),
+        url("https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+    }
+    .hero-content { max-width: 560px; }
+    .hero h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; margin: 0 0 18px; }
+    .button {
+      display: inline-block;
+      padding: 12px 22px;
+      margin-top: 12px;
+      background: #d45a27;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    section { padding: 64px 8%; }
+    .section-heading { text-align: center; margin-bottom: 32px; }
+    .section-heading h2 { margin-bottom: 6px; font-size: 2rem; }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px #00000010;
+    }
+    .card img { width: 100%; height: 180px; object-fit: cover; display: block; }
+    .card-content { padding: 18px; }
+    .card h3 { margin: 0 0 6px; }
+    .price { color: #d45a27; font-weight: bold; }
+    .about {
+      background: #f3e8d7;
+      text-align: center;
+    }
+    .about p { max-width: 700px; margin: auto; }
+    .contact { text-align: center; }
+    footer {
+      background: #29251f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 8px; }
+      nav a { margin: 0 8px; font-size: .9rem; }
+      .hero { min-height: 380px; padding: 60px 8%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Fresh Table</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Good food.<br>Good mood.</h1>
+        <p>Freshly prepared meals and refreshing drinks, made for sharing.</p>
+        <a class="button" href="#menu">Explore the menu</a>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="section-heading">
+        <h2>Our Favorites</h2>
+        <p>Made fresh with ingredients we love.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=80" alt="Colorful fresh salad">
+          <div class="card-content">
+            <h3>Garden Salad</h3>
+            <p>Greens, avocado, tomato,</p>
+            <span class="price">559¥</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80" alt="Freshly baked pizza">
+          <div class="card-content">
+            <h3>Classic Pizza</h3>
+            <p>Tomato, mozzarella, basil, and a crisp crust.</p>
+            <span class="price">1280¥</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80" alt="Cold refreshing drink">
+          <div class="card-content">
+            <h3>Citrus Cooler</h3>
+            <p>Fresh lemon, orange, and sparkling water.</p>
+            <span class="price">420¥</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-heading">
+        <h2>A little about us</h2>
+      </div>
+      <p>At Fresh Table, we believe good meals start with fresh ingredients and are best enjoyed together. Stop by for lunch, dinner, or a drink with friends.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-heading">
+        <h2>Visit us</h2>
+        <p>123 Market Street  Open daily, 10 AM 9PM</p>
+        <p>Email: hello@spicygoods.com  Phone: 070 000000</p>
+        <a class="button" href="mailto:hello@spicyfoods.com">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>  All rights reserved.</footer>
+</body>
+</html>
+``
